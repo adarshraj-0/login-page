@@ -11,3 +11,5 @@ update 4.0
 update 5.0
 
 update 6.0
+
+update 7.0
